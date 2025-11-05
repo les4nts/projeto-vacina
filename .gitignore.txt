@@ -1,0 +1,12 @@
+# Ignorar qualquer coisa que não seja seu script
+*.pyc
+__pycache__/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Se quiser, ignore tudo e depois libere só o que interessa
+/*
+!vacina_crianca.py
+!README.md
+!.gitignore
